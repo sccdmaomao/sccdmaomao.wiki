@@ -1,0 +1,1 @@
+This page talks about tech stack
